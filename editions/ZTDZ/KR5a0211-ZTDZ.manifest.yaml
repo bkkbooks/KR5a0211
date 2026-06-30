@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0211/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0211/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 離明瑞象燈儀
+  date: '2015-08-28 23:40:57.362962'
+  source:
+    repository: kanripo
+    path: KR5a0211
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0211_000-ZTDZ.yaml, hash: 'sha256:129a4ba2d9e1962e5b3ecef211991b2eb9ec23f4f2a248aa5994abef99261a28'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0211_000-ZTDZ.markers.yaml, hash: 'sha256:2463c536041afa344c851956bf77baa0f2139e9721d93221a1d3f30e5261ef39'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0211_SJB_000-030584b
+    span:
+    - body
+    - 0
+    - 2002
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:400ffb7c07c3bdd6839101723a4a7cd3f026186d5c13709fa6b6e64ebf4b0f5c
